@@ -25,4 +25,5 @@ Multi-screen React Native app dengan React Navigation.
 ![App Screen](assets/home.PNG)
 ![App Screen](assets/search.PNG)
 
-  
+  ## 🔗 Live Preview
+[Cek di Expo Snack](https://snack.expo.dev/@itamgosong/e7c8e3)
